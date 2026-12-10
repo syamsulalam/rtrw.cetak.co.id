@@ -1,0 +1,2 @@
+url,rel,score,verdict,failing
+/,index.html,58,NOT-INDEXABLE,canonical;sitemap;indegree;word_count;title;meta_description;structured_data
